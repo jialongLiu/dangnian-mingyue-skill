@@ -31,7 +31,7 @@
 ## 安装
 
 ```bash
-npx skills add dangnian-mingyue-skill
+npx skills add jialongLiu/dangnian-mingyue-skill
 ```
 
 然后在 Claude Code 里：
